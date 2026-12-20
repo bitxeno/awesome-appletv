@@ -30,6 +30,8 @@
 
 <img align="center" width="18" src="./img/appstore.svg"> [**BestTV**](https://apps.apple.com/cn/app/besttv-live-stream-player/id6443592543)：简洁的 IPTV 电视直播 app，支持多源切换
 
+<img align="center" width="18" src="./img/appstore.svg"> [**Native IPTV**](https://apps.apple.com/us/app/native-iptv-smart-tv-player/id6810691537)：原生 SwiftUI 4K HDR 播放器，统一支持 M3U/XMLTV、Xtream Codes、Plex、Jellyfin、Emby 与 NAS（SMB/WebDAV/DLNA），支持四画面多视图与无中转直连（纯播放器，不含任何直播源）
+
 <img align="center" width="18" src="./img/github.svg"> [**SimpleLiveTVOS**](https://github.com/pcccccc/SimpleLiveTVOS)：开源直播聚合 app
 
 ### 音乐
