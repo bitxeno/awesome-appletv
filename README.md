@@ -76,6 +76,7 @@
 
 <img align="center" width="18" src="./img/appstore.svg"> [**TV Stats**](https://apps.apple.com/us/app/tv-stats/id6756169120)：Apple TV 设备状态监测工具
 
+<img align="center" width="18" src="./img/appstore.svg"> [**Remio Remote Desktop**](https://apps.apple.com/app/apple-store/id6759306575?pt=88688802&ct=github-global-awesome-appletv&mt=8)：在 Apple TV 上远程控制 Mac、Windows 或 Linux 电脑，Siri Remote 可当触控板（电脑需安装 Remio Host）
 
 ## 侧载
 
