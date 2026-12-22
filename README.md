@@ -24,6 +24,8 @@
 
 <img align="center" width="18" src="./img/appstore.svg"> [**Alplayer**](https://apps.apple.com/au/app/alplayer/id1660917007)：功能丰富的云盘播放器，支持 115，pikpak、夸克等网盘
 
+<img align="center" width="18" src="./img/github.svg"> [**OpenPlayX**](https://github.com/openplayx/openplayx)：个人媒体库播放器，支持 NAS（SMB/WebDAV）、Jellyfin、Plex、Emby；Apple TV 安装方式见[官方指南](https://openplayx.com/download/)。
+
 ### 电视/直播
 
 <img align="center" width="18" src="./img/appstore.svg"> [**APTV**](https://apps.apple.com/cn/app/aptv/id1630403500)：可实时预览的 IPTV 电视直播 app，最好用的电视直播app
